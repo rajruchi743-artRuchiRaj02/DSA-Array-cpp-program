@@ -1,0 +1,22 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+	int arr1[5];
+	int arr2[5];
+	cout<<"Enter the elements of array1: "<<endl;
+	for(int i=0;i<5;i++){
+		cin>>arr1[i];
+	}
+	cout<<"Enter the elements of array2: "<<endl;
+	for(int i=0;i<5;i++){
+		cin>>arr2[i];
+	}
+	int sum=0;
+	
+	for(int i=0;i<5;i++){
+		sum+=arr1[i]+arr2[i];
+	}
+	
+	cout<<"Total sum: "<<sum<<endl;
+}
